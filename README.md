@@ -3,7 +3,7 @@
 Aplikasi mobile sederhana berbasis **Flutter** yang menyajikan informasi seputar destinasi wisata **Farm House Lembang, Bandung**. Proyek ini dikerjakan sebagai bagian dari latihan praktikum **Modul 14: Flutter Layout & Widget**.
 
 ## Gambaran Umum
-Aplikasi ini menampilkan halaman detail destinasi wisata dengan susunan tata letak (*layout*) yang rapi dan responsif terhadap guliran layar. Melalui tampilan aplikasi, pengguna dapat melihat foto utama lokasi wisata, informasi waktu operasional dan harga tiket, deskripsi singkat destinasi, serta kumpulan foto tambahan dalam galeri geser horizontal.
+Aplikasi ini menampilkan halaman detail destinasi wisata (`DetailScreen`) dengan susunan tata letak (*layout*) yang rapi dan responsif terhadap guliran layar. Melalui tampilan aplikasi, pengguna dapat melihat foto utama lokasi wisata, informasi waktu operasional dan harga tiket, deskripsi singkat destinasi, serta kumpulan foto tambahan dalam galeri geser horizontal.
 
 ## Tujuan Praktikum
 * Menerapkan penyusunan tata letak antarmuka menggunakan widget dasar Flutter (`Column`, `Row`, `Container`, `Padding`, dan `SizedBox`).
@@ -47,19 +47,19 @@ Aplikasi ini menampilkan halaman detail destinasi wisata dengan susunan tata let
     │   ├── detail_screen.dart
     │   └── main.dart
     ├── screenshots/
-    │   ├── detail-screen.jpg
-    │   └── gallery-scroll.jpg
+    │   ├── Screenshot 2026-12-03 175138.jpg
+    │   └── Screenshot 2026-12-03 175215.jpg
     ├── pubspec.yaml
     ├── pubspec.lock
     └── README.md
 
 ## Dokumentasi Tampilan
 
-### Halaman Detail & Info Wisata
-![Halaman Detail Wisata Bandung](screenshots/detail-screen.jpg)
+### Tampilan Detail & Foto Awal
+![Tampilan Detail & Foto Awal](screenshots/Screenshot%202026-12-03%20175138.jpg)
 
-### Galeri Foto Horizontal
-![Galeri Foto Horizontal Wisata Bandung](screenshots/gallery-scroll.jpg)
+### Tampilan Saat  Foto Digeser
+![Tampilan Saat Foto Digeser](screenshots/Screenshot%202026-12-03%20175215.jpg)
 
 ## Cara Menjalankan Aplikasi
 Pastikan **Flutter SDK** sudah terinstal dan terkonfigurasi di perangkat Anda.
