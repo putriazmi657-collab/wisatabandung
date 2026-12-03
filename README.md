@@ -42,13 +42,12 @@ Aplikasi ini menampilkan halaman detail destinasi wisata (`DetailScreen`) dengan
     │   ├── farm-house.jpg
     │   ├── farmhouse-lembang.jpg
     │   ├── liburan-di-farmhouse.jpg
-    │   └── photo3jpg.jpg
+    │   ├── photo3jpg.jpg
+    │   ├── Tampilan Detail & Foto Awal.png
+    │   └── Tampilan Saat  Foto Digeser.png
     ├── lib/
     │   ├── detail_screen.dart
     │   └── main.dart
-    ├── screenshots/
-    │   ├── Screenshot 2026-12-03 175138.jpg
-    │   └── Screenshot 2026-12-03 175215.jpg
     ├── pubspec.yaml
     ├── pubspec.lock
     └── README.md
@@ -56,10 +55,10 @@ Aplikasi ini menampilkan halaman detail destinasi wisata (`DetailScreen`) dengan
 ## Dokumentasi Tampilan
 
 ### Tampilan Detail & Foto Awal
-![Tampilan Detail & Foto Awal](screenshots/Screenshot%202026-12-03%20175138.jpg)
+![Tampilan Detail & Foto Awal](images/Tampilan%20Detail%20%26%20Foto%20Awal.png)
 
-### Tampilan Saat  Foto Digeser
-![Tampilan Saat Foto Digeser](screenshots/Screenshot%202026-12-03%20175215.jpg)
+### Tampilan Saat Foto Digeser
+![Tampilan Saat Foto Digeser](images/Tampilan%20Saat%20%20Foto%20Digeser.png)
 
 ## Cara Menjalankan Aplikasi
 Pastikan **Flutter SDK** sudah terinstal dan terkonfigurasi di perangkat Anda.
